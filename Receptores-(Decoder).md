@@ -8,3 +8,4 @@
 **Preferencia de instalação**
 
 [Kit de antena Vivensis Vx 10 ](https://www.youtube.com/watch?v=MmgoZU8bVfY&list=PLZXg123qWblM&index=4) <br>
+[Receptor solo Vivensis Vx 10](https://lista.mercadolivre.com.br/receptor-vivensis-vx10) <br>
