@@ -1,0 +1,10 @@
+**Instalação**
+
+????
+
+**Localizar satélite**
+
+[TUTORIAL COMO LOCALIZAR O SATELITE 70W KU SATLINK WS 6933](https://www.youtube.com/watch?v=RFUdPjoVPOM) <br>
+[Achando sinal da antena ku starone c2/d2 em 30 segundos com sat link 6933](https://www.youtube.com/watch?v=w7Lg4mJytu0&t=89s) <br>
+[COMO ADICIONAR O SATÉLITE D2 NO SATLINK 6933](https://www.youtube.com/watch?v=NFhzjk6oBtE) <br>
+
