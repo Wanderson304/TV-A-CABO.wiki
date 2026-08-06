@@ -1,4 +1,4 @@
 **Medição de sinal**
-
+[Saturação/Sinal Fraco/Congelamento/TV DIGITAL](https://www.youtube.com/watch?v=0cq8iP9aajQ) <br>
 [MEDIDOR CAMPO - SINAL ANTENA](https://www.youtube.com/watch?v=4G0jKyTrbY4) <br>
 [MEDIDOR DE SATÉLITE ZATECH,TESTEI ESSE É O MELHOR MEDIDOR](https://www.youtube.com/watch?v=7xOhP1XIwZ8) <br>
