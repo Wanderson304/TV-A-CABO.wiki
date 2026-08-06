@@ -1,1 +1,5 @@
 **Aplicador de Sinal**
+
+
+**Aparelhos**
+
