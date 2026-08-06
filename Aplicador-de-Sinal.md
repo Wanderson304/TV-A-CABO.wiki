@@ -5,6 +5,6 @@
 [TESTE AMPLIFICADOR DE ANTENAS S/ MEDIDOR DE CAMPO](https://www.youtube.com/watch?v=ZzsKP1_cwNc) <br>
 [Amplificador de Antena Digital da Shopee: Ele Resolveu Meu Problema de Sinal Fraco?](https://www.youtube.com/watch?v=So1P09RU3QU) - [[BASE]] <br>
 [ANTENA COLETIVA SINAL RUIM/SINAL FRACO/TV APARTAMENTO](https://www.youtube.com/watch?v=Iae9GdI8uxE) - Como medir portêia de sinal<br>
-[Projeto de Amplificador de Linha - TV DIGITAL](https://www.youtube.com/watch?v=kwaWeZw9qsk) - Calculo de sinal - [[BASE]] <br>
+[Projeto de Amplificador de Linha - TV DIGITAL](https://www.youtube.com/watch?v=kwaWeZw9qsk) - Calculo de perda de potencia de sinal - [[BASE]] <br>
 
 
